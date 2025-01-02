@@ -1,0 +1,1 @@
+[Terms of service](terms_of.service.md)
