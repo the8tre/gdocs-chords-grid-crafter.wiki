@@ -1,1 +1,1 @@
-[Terms of service](terms_of.service.md)
+[Terms of service](terms_of_service)
