@@ -1,3 +1,10 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/the8tre/gdocs-chords-grid-crafter/assets/images/cgc-logo-black.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/the8tre/gdocs-chords-grid-crafter/assets/images/cgc-logo-white.png">
+</picture>
+
+# Chords Grid Crafter ‐ Google Docs Add‐on
+
 ## Description and motivation
 This add-on is meant to help you to write your music using the Chords grid notation as it's described [here](https://en.wikipedia.org/wiki/Chord_chart#Grid_notation)
 
