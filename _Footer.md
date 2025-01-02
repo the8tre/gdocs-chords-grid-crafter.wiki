@@ -1,0 +1,1 @@
+| [Privacy policy](Privacy-Policy) | [Terms of service](Terms-Of-Service) | [Report an issue](https://github.com/the8tre/gdocs-chords-grid-crafter/issues/new) | [Ask for support](https://github.com/the8tre/gdocs-chords-grid-crafter/discussions) |
