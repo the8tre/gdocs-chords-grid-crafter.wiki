@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/images/cgc-logo-black.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/images/cgc-logo-white.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/the8tre/gdocs-chords-grid-crafter/assets/images/cgc-logo-black.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/the8tre/gdocs-chords-grid-crafter/assets/images/cgc-logo-white.png">
 </picture>
 
 # Chords Grid Crafter ‐ Google Docs Add‐on
