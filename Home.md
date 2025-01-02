@@ -1,4 +1,8 @@
-![Logo](assets/images/cgc-logo-white.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/cgc-logo-black.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/cgc-logo-white.png">
+</picture>
+
 # Chords Grid Crafter ‐ Google Docs Add‐on
 
 ## Description and motivation
