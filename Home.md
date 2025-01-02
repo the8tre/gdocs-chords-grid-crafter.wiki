@@ -1,59 +1,64 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/the8tre/gdocs-chords-grid-crafter/assets/images/cgc-logo-black.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/the8tre/gdocs-chords-grid-crafter/assets/images/cgc-logo-white.png">
-</picture>
+# ![logo](images/cgc-logo-white.png)<br/>Chords Grid Crafter ‐ Google Docs Add‐on
 
-# Chords Grid Crafter ‐ Google Docs Add‐on
+## Motivation and description
+The Chords Grid notation is a very useful tool when you want to make sure all members of your band are aligned on what they should play. You can learn more [here](https://en.wikipedia.org/wiki/Chord_chart#Grid_notation) and [here](https://www.imusic-school.com/blog/fr-guitare/debuter-guitare/grille-accords/)
 
-## Description and motivation
-This add-on is meant to help you to write your music using the Chords grid notation as it's described [here](https://en.wikipedia.org/wiki/Chord_chart#Grid_notation)
+This add-on is meant to help you to write and maintain your Chords Grids straight from your Google Docs document.  
+It outputs your grid into the document being edited and let's you re-edit it later if you need to bring some changes.
 
-![Overview](assets/images/overview.png)
+![Overview](images/overview.png)
 
-## How to install it
+## Install it
 Just install it from the [Google Workspace Marketplace]()
 
-## How to run it
+## Run it
 The add-on can be used from any opened Google document in the menu `Addons -> Chords Grid Crafter -> Show panel`. This will open a sidebar with all the functionality provided.
 
-## How it works
-The add-on let's you write all the chords that make your grid and then inserts the grid as an image into the document being edited. The generated image holds the full grid description allowing for it to be edited again later.
-
-## How to use it
-Enter your chords into the text field and separate them with a space.<br/>
-<img src="assets/images/basic_usage.png" width="200px"/><br/>
+## Use it
+Enter your chords into the text field and separate them with a space.  
+<img src="images/basic_usage.png" width="200px"/><br/>
 You can enter up to 3 chords per field which will be automatically arranged into the grid as follows:
-| Chords count  | Preview                                                   | Details                                                                                                                                                      |
-| ------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1             | <img src="assets/images/1_chord.png" width="100px"/>      |                                                                                                                                                              |
-| 2             | <img src="assets/images/2_chords.png" width="100px"/>     |                                                                                                                                                              |
-| 3             | <img src="assets/images/3_chords.png" width="100px"/>     |                                                                                                                                                              |
-| 3 alternative | <img src="assets/images/3_chords_alt.png" width="100px"/> | When you entered 3 chords you can select an alternative split of the bar using the dedicated button: <img src="assets/images/alt_layout.png" width="200px"/> |
-| 4             | <img src="assets/images/4_chords.png" width="100px"/>     |                                                                                                                                                              |
+| Chords count  | Preview                                            | Details                                                                                                                                               |
+| ------------- | -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1             | <img src="images/1_chord.png" width="100px"/>      |                                                                                                                                                       |
+| 2             | <img src="images/2_chords.png" width="100px"/>     |                                                                                                                                                       |
+| 3             | <img src="images/3_chords.png" width="100px"/>     |                                                                                                                                                       |
+| 3 alternative | <img src="images/3_chords_alt.png" width="100px"/> | When you entered 3 chords you can select an alternative split of the bar using the dedicated button: <img src="images/alt_layout.png" width="200px"/> |
+| 4             | <img src="images/4_chords.png" width="100px"/>     |                                                                                                                                                       |
 
-Once you're done with this first bar click the `+` button or hit the `[Enter]` key to add a new row and start editing it:<br/>
-<img src="assets/images/add_row.png" width="200px"/><br/>
+Once you're done with this first bar click the `+` button or hit the `[Enter]` key to add a new row and start editing it:  
+<img src="images/add_row.png" width="200px"/>
 > [!TIP]
-> You can navigate through the rows using your keyboard arrow key up/down. 
+> You can navigate through the rows using your keyboard arrow key up/down.
 
-Once you're done entering all you bars you're ready to insert it into your document. Place the cursor in the document where you want to insert your drid and click the `Insert / Replace` button:<br/>
-<img src="assets/images/insert.png" width="200px"/>
+Once you're done entering all you bars you're ready to insert it into your document. Place the cursor in the document where you want to insert your drid and click the `Insert / Replace` button:  
+| Input                                        | Result                                            |
+| -------------------------------------------- | ------------------------------------------------- |
+| <img src="images/insert.png" width="200px"/> | <img src="images/simple_grid.png" width="200px"/> |
+
+
+
+### Re-edit an existing Chords Grid
+If you need to make some changes to a Chords Grid you previously created simply select it in your document and click the `Load from selection` button.  
+The editor will be populated with the content of your grid, keeping track of all initial settings (scale, font etc).  
+<img src="images/re_edit.png" width="500px"/>
 
 ## Settings
 ### Output scale
 Scales the grid to the specified percentage.
 
 ### Font
-Choose the output font from the dropdown. The font is used in the preview panel at the some.
+Choose the output font from the dropdown.  
+The font is used both in the preview panel and when inserting in the document.
 
-### Chords order
+### Chords reading order
 Choose from dropdown whether the chords order is applied clockwise or not.
 
 Example if you entered the `A B C D` chords sequence=
 - Clockwise
-  - <img src="assets/images/clockwise.png" width="100px"/>
+  - <img src="images/clockwise.png" width="100px"/>
 - Non-clockwise
-  - <img src="assets/images/non_clockwise.png" width="100px"/>
+  - <img src="images/non_clockwise.png" width="100px"/>
 
 ## Issues or ideas for improvement
 The plugin is just a hobby project of mine and is non-profitable. The code is open source and can be found [here](https://github.com/the8tre/gdocs-chords-grid-crafter) on GitHub. It does not collect any data of yours or read documents outside the document being edited. If you have any idea for improvement or encounter any issue, please let me know, and I’d be happy to resolve it if my time schedule allows me to.
