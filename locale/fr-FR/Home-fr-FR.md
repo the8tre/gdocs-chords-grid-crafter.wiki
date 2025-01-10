@@ -26,13 +26,22 @@ You can enter up to 3 chords per field which will be automatically arranged into
 | 3 alternative | <img src="images/3_chords_alt.png" width="100px"/> | When you entered 3 chords you can select an alternative split of the bar using the dedicated button: <img src="images/alt_layout.png" width="200px"/> |
 | 4             | <img src="images/4_chords.png" width="100px"/>     |                                                                                                                                                       |
 
-Once you're done with this first bar click the `+` button or hit the `[Enter]` key to add a new row and start editing it:<br/>
-<img src="images/add_row.png" width="200px"/><br/>
+Once you're done with this first bar click the `+` button or hit the `[Enter]` key to add a new row and start editing it:  
+<img src="locale/fr-FR/images/add_row.png" width="200px"/>
 > [!TIP]
-> You can navigate through the rows using your keyboard arrow key up/down. 
+> You can navigate through the rows using your keyboard arrow key up/down.
 
-Once you're done entering all you bars you're ready to insert it into your document. Place the cursor in the document where you want to insert your drid and click the `Insert / Replace` button:<br/>
-<img src="images/insert.png" width="200px"/>
+Once you're done entering all you bars you're ready to insert it into your document. Place the cursor in the document where you want to insert your drid and click the `Insert / Replace` button:  
+| Input                                                     | Result                                            |
+| --------------------------------------------------------- | ------------------------------------------------- |
+| <img src="locale/fr-FR/images/insert.png" width="200px"/> | <img src="images/simple_grid.png" width="200px"/> |
+
+
+
+### Re-edit an existing Chords Grid
+If you need to make some changes to a Chords Grid you previously created simply select it in your document and click the `Load selection` button.  
+The editor will be populated with the content of your grid, keeping track of all initial settings (scale, font etc).  
+<img src="locale/fr-FR/images/re_edit.png" width="500px"/>
 
 ## Settings
 ### Output scale
@@ -41,14 +50,12 @@ Scales the grid to the specified percentage.
 ### Font
 Choose the output font from the dropdown. The font is used in the preview panel at the some.
 
-### Chords order
-Choose from dropdown whether the chords order is applied clockwise or not.
-
-Example if you entered the `A B C D` chords sequence=
+### Chords reading order
+Choose from dropdown whether the chords should be read clockwise or not:
 - Clockwise
-  - <img src="images/clockwise.png" width="100px"/>
+  - <img src="images/4_clockwise.png" width="100px"/> <img src="images/3_clockwise.png" width="100px"/>
 - Non-clockwise
-  - <img src="images/non_clockwise.png" width="100px"/>
+  - <img src="images/4_non_clockwise.png" width="100px"/> <img src="images/3_non_clockwise.png" width="100px"/>
 
 ## Issues or ideas for improvement
 The plugin is just a hobby project of mine and is non-profitable. The code is open source and can be found [here](https://github.com/the8tre/gdocs-chords-grid-crafter) on GitHub. It does not collect any data of yours or read documents outside the document being edited. If you have any idea for improvement or encounter any issue, please let me know, and I’d be happy to resolve it if my time schedule allows me to.

@@ -52,13 +52,11 @@ Choose the output font from the dropdown.
 The font is used both in the preview panel and when inserting in the document.
 
 ### Chords reading order
-Choose from dropdown whether the chords order is applied clockwise or not.
-
-Example if you entered the `A B C D` chords sequence=
+Choose from dropdown whether the chords should be read clockwise or not:
 - Clockwise
-  - <img src="images/clockwise.png" width="100px"/>
+  - <img src="images/4_clockwise.png" width="100px"/> <img src="images/3_clockwise.png" width="100px"/>
 - Non-clockwise
-  - <img src="images/non_clockwise.png" width="100px"/>
+  - <img src="images/4_non_clockwise.png" width="100px"/> <img src="images/3_non_clockwise.png" width="100px"/>
 
 ## Issues or ideas for improvement
 The plugin is just a hobby project of mine and is non-profitable. The code is open source and can be found [here](https://github.com/the8tre/gdocs-chords-grid-crafter) on GitHub. It does not collect any data of yours or read documents outside the document being edited. If you have any idea for improvement or encounter any issue, please let me know, and I’d be happy to resolve it if my time schedule allows me to.
