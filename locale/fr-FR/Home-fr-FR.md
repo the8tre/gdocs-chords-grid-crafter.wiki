@@ -3,7 +3,7 @@
 ## Description et motivation
 This add-on is meant to help you to write your music using the Chords grid notation as it's described [here](https://en.wikipedia.org/wiki/Chord_chart#Grid_notation)
 
-<img src="/locale/fr-FR/images/overview.png" width="800px"/> 
+<img src="locale/fr-FR/images/overview.png" width="800px"/> 
 
 ## How to install it
 Just install it from the [Google Workspace Marketplace]()
