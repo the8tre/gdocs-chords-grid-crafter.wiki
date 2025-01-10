@@ -1,9 +1,9 @@
-# ![logo](images/cgc-logo-white.png)<br/>Chords Grid Crafter ‐ Extension Google Docs
+# ![logo](/images/application-card-banner.png)<br/>Chords Grid Crafter ‐ Extension Google Docs
 
 ## Description et motivation
 This add-on is meant to help you to write your music using the Chords grid notation as it's described [here](https://en.wikipedia.org/wiki/Chord_chart#Grid_notation)
 
-![Overview](images/overview.png)
+<img src="/locale/fr-FR/images/overview.png" width="800px"/> 
 
 ## How to install it
 Just install it from the [Google Workspace Marketplace]()
@@ -16,7 +16,7 @@ The add-on let's you write all the chords that make your grid and then inserts t
 
 ## How to use it
 Enter your chords into the text field and separate them with a space.<br/>
-<img src="images/basic_usage.png" width="200px"/><br/>
+<img src="/locale/fr-FR/images/basic_usage.png" width="200px"/><br/>
 You can enter up to 3 chords per field which will be automatically arranged into the grid as follows:
 | Chords count  | Preview                                            | Details                                                                                                                                               |
 | ------------- | -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |

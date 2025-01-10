@@ -1,4 +1,4 @@
-# ![logo](images/cgc-logo-white.png)<br/>Chords Grid Crafter ‐ Google Docs Add‐on
+# ![logo](images/application-card-banner.png)<br/>Chords Grid Crafter ‐ Google Docs Add‐on
 
 ## Motivation and description
 The Chords Grid notation is a very useful tool when you want to make sure all members of your band are aligned on what they should play. You can learn more [here](https://en.wikipedia.org/wiki/Chord_chart#Grid_notation) and [here](https://www.imusic-school.com/blog/fr-guitare/debuter-guitare/grille-accords/)
@@ -6,7 +6,7 @@ The Chords Grid notation is a very useful tool when you want to make sure all me
 This add-on is meant to help you to write and maintain your Chords Grids straight from your Google Docs document.  
 It outputs your grid into the document being edited and let's you re-edit it later if you need to bring some changes.
 
-![Overview](images/overview.png)
+<img src="images/overview.png" width="800px"/> 
 
 ## Install it
 Just install it from the [Google Workspace Marketplace]()
@@ -39,7 +39,7 @@ Once you're done entering all you bars you're ready to insert it into your docum
 
 
 ### Re-edit an existing Chords Grid
-If you need to make some changes to a Chords Grid you previously created simply select it in your document and click the `Load from selection` button.  
+If you need to make some changes to a Chords Grid you previously created simply select it in your document and click the `Load selection` button.  
 The editor will be populated with the content of your grid, keeping track of all initial settings (scale, font etc).  
 <img src="images/re_edit.png" width="500px"/>
 
