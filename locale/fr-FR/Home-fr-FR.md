@@ -16,7 +16,7 @@ The add-on let's you write all the chords that make your grid and then inserts t
 
 ## How to use it
 Enter your chords into the text field and separate them with a space.<br/>
-<img src="/locale/fr-FR/images/basic_usage.png" width="200px"/><br/>
+<img src="locale/fr-FR/images/basic_usage.png" width="200px"/><br/>
 You can enter up to 3 chords per field which will be automatically arranged into the grid as follows:
 | Chords count  | Preview                                            | Details                                                                                                                                               |
 | ------------- | -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
