@@ -1,4 +1,4 @@
-# ![logo](/images/application-card-banner.png)<br/>Chords Grid Crafter ‐ Extension Google Docs
+# ![logo](images/application-card-banner.png)<br/>Chords Grid Crafter ‐ Extension Google Docs
 
 ## Description et motivation
 This add-on is meant to help you to write your music using the Chords grid notation as it's described [here](https://en.wikipedia.org/wiki/Chord_chart#Grid_notation)
