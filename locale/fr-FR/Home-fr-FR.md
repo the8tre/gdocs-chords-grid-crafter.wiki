@@ -44,8 +44,12 @@ The editor will be populated with the content of your grid, keeping track of all
 <img src="locale/fr-FR/images/re_edit.png" width="500px"/>
 
 ## Settings
-### Output scale
-Scales the grid to the specified percentage.
+### Shape
+Choose to render each cell of the grid as:
+- A square
+  - <img src="images/square.png" width="100px"/>
+- A Rectangle
+  - <img src="images/rectangle.png" width="100px"/>
 
 ### Font
 Choose the output font from the dropdown. The font is used in the preview panel at the some.
@@ -56,6 +60,9 @@ Choose from dropdown whether the chords should be read clockwise or not:
   - <img src="images/4_clockwise.png" width="100px"/> <img src="images/3_clockwise.png" width="100px"/>
 - Non-clockwise
   - <img src="images/4_non_clockwise.png" width="100px"/> <img src="images/3_non_clockwise.png" width="100px"/>
+
+### Output scale
+Scales the grid to the specified percentage.
 
 ## Issues or ideas for improvement
 The plugin is just a hobby project of mine and is non-profitable. The code is open source and can be found [here](https://github.com/the8tre/gdocs-chords-grid-crafter) on GitHub. It does not collect any data of yours or read documents outside the document being edited. If you have any idea for improvement or encounter any issue, please let me know, and I’d be happy to resolve it if my time schedule allows me to.
