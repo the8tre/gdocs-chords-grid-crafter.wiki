@@ -1,68 +1,68 @@
 # ![logo](images/application-card-banner.png)<br/>Chords Grid Crafter ‐ Extension Google Docs
 
 ## Description et motivation
-This add-on is meant to help you to write your music using the Chords grid notation as it's described [here](https://en.wikipedia.org/wiki/Chord_chart#Grid_notation)
+Cette extension Google Docs va vous aider à écrire votre musique sous forme de grilles d'accords telle que la notation est décrite [ici](https://en.wikipedia.org/wiki/Chord_chart#Grid_notation) ou [là](https://www.imusic-school.com/blog/fr-guitare/debuter-guitare/grille-accords/)
 
 <img src="locale/fr-FR/images/overview.png" width="800px"/> 
 
-## How to install it
-Just install it from the [Google Workspace Marketplace]()
+## Comment l'installer
+L'extension peut être installée depuis le [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/chords_grid_crafter/288629459826)
 
-## How to run it
-The add-on can be used from any opened Google document in the menu `Addons -> Chords Grid Crafter -> Show panel`. This will open a sidebar with all the functionality provided.
+## Comment l'exécuter
+Une fois installée vous pouvez utiliser l'extension depuis tout document Google docs. Lorsqu'un document est ouvert cliquez dans le menu sur The add-on can be used from any opened Google document in the menu `Extensions -> Chords Grid Crafter -> Afficher le panneau`. Cela ouvrira le panneau latéral de l'extension dans lequel vous pouvez créer vos grilles d'accords.
 
-## How it works
-The add-on let's you write all the chords that make your grid and then inserts the grid as an image into the document being edited. The generated image holds the full grid description allowing for it to be edited again later.
+## Comment cela fonctionne
+L'extension vous permet de décrire votre grille d'accords qui sera ensuite insérée sous forme d'image à l'endroit sélectionné dans le document courant. L'image de grille contient tous les détails nécessaires pour que vous puissiez par la suite continuer à l'éditer.
 
-## How to use it
-Enter your chords into the text field and separate them with a space.<br/>
-<img src="locale/fr-FR/images/basic_usage.png" width="200px"/><br/>
-You can enter up to 3 chords per field which will be automatically arranged into the grid as follows:
-| Chords count  | Preview                                            | Details                                                                                                                                               |
-| ------------- | -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1             | <img src="images/1_chord.png" width="100px"/>      |                                                                                                                                                       |
-| 2             | <img src="images/2_chords.png" width="100px"/>     |                                                                                                                                                       |
-| 3             | <img src="images/3_chords.png" width="100px"/>     |                                                                                                                                                       |
-| 3 alternative | <img src="images/3_chords_alt.png" width="100px"/> | When you entered 3 chords you can select an alternative split of the bar using the dedicated button: <img src="images/alt_layout.png" width="200px"/> |
-| 4             | <img src="images/4_chords.png" width="100px"/>     |                                                                                                                                                       |
+## Comment l'utiliser
+Chaque champ de texte représente une mesure de votre musique.  
+Saisissez dans le champ texte vos accords séparés par des espaces.  
+<img src="locale/fr-FR/images/basic_usage.png" width="200px"/>  
+Vous vous saisir jusqu'à 4 accords par mesure, ils seront automatiquement arrangés comme suit:
+| Nombre d'accords | Aperçu                                             | Détails                                                                                                                                                                               |
+| ---------------- | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1                | <img src="images/1_chord.png" width="100px"/>      |                                                                                                                                                                                       |
+| 2                | <img src="images/2_chords.png" width="100px"/>     |                                                                                                                                                                                       |
+| 3                | <img src="images/3_chords.png" width="100px"/>     |                                                                                                                                                                                       |
+| 3 alternative    | <img src="images/3_chords_alt.png" width="100px"/> | Quand vous saisissez 3 accords vous pouvez choisir une disposition alternative en cliquant sur le bouton à droite du champ de texte: <img src="images/alt_layout.png" width="200px"/> |
+| 4                | <img src="images/4_chords.png" width="100px"/>     |                                                                                                                                                                                       |
 
-Once you're done with this first bar click the `+` button or hit the `[Enter]` key to add a new row and start editing it:  
+Une fois la saisie d'une mesure terminée cliquez sur `+` ou `Entrée` pour comment l'édition d'une nouvelle mesure:  
 <img src="locale/fr-FR/images/add_row.png" width="200px"/>
 > [!TIP]
-> You can navigate through the rows using your keyboard arrow key up/down.
+> Vous pouvez naviguer entre les différentes mesures en utilisant les flèches haut/bas de votre clavier.
 
-Once you're done entering all you bars you're ready to insert it into your document. Place the cursor in the document where you want to insert your drid and click the `Insert / Replace` button:  
+Une fois que vous avez saisi toutes les mesures désirées vous êtes prêt à insérer la grille dans votre document. Placez le curseur à l'endroit voulu de votre document et cliquez sur le bouton `Insérer / Remplacer`:  
 | Input                                                     | Result                                            |
 | --------------------------------------------------------- | ------------------------------------------------- |
 | <img src="locale/fr-FR/images/insert.png" width="200px"/> | <img src="images/simple_grid.png" width="200px"/> |
 
 
 
-### Re-edit an existing Chords Grid
-If you need to make some changes to a Chords Grid you previously created simply select it in your document and click the `Load selection` button.  
-The editor will be populated with the content of your grid, keeping track of all initial settings (scale, font etc).  
+### Editer une grille d'accords existante
+Si vous voulez apporter des modifications à une grille d'accords précédemment créée il vous suffit de la sélectionner dans votre document et de cliquer sur le bouton `Charger la sélection`. Le panneau latéral de l'extension sera rempli par les mesures constituant la grille sélectionnée qui est de nouveau prête à être modifiée en conservant toutes les options sélectionnées (échelle, police etc).  
 <img src="locale/fr-FR/images/re_edit.png" width="500px"/>
 
-## Settings
-### Shape
-Choose to render each cell of the grid as:
-- A square
+## Options
+### Forme
+Chaque mesure peut être générée sous forme:
+- D'un carré
   - <img src="images/square.png" width="100px"/>
-- A Rectangle
+- D'un rectangle
   - <img src="images/rectangle.png" width="100px"/>
 
-### Font
-Choose the output font from the dropdown. The font is used in the preview panel at the some.
+### Police
+Choisissez la police de caractère que vous désirez pour dessiner votre grille. L'aperçu utilise également la police sélectionnée.
 
-### Chords reading order
-Choose from dropdown whether the chords should be read clockwise or not:
-- Clockwise
+### Ordre de lecture des accords
+Choisissez dans quel ordre vous désirez lire les accords pour chaque mesure:
+- Sens horaire
   - <img src="images/4_clockwise.png" width="100px"/> <img src="images/3_clockwise.png" width="100px"/>
-- Non-clockwise
+- Sens non horaire
   - <img src="images/4_non_clockwise.png" width="100px"/> <img src="images/3_non_clockwise.png" width="100px"/>
 
-### Output scale
-Scales the grid to the specified percentage.
+### Echelle de sortie
+Choisissez comment la grille sera dimensionnée au moment de l'insertion dans le document.
 
 ## Issues or ideas for improvement
 The plugin is just a hobby project of mine and is non-profitable. The code is open source and can be found [here](https://github.com/the8tre/gdocs-chords-grid-crafter) on GitHub. It does not collect any data of yours or read documents outside the document being edited. If you have any idea for improvement or encounter any issue, please let me know, and I’d be happy to resolve it if my time schedule allows me to.

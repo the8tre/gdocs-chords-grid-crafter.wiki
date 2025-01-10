@@ -9,15 +9,16 @@ It outputs your grid into the document being edited and let's you re-edit it lat
 <img src="images/overview.png" width="800px"/> 
 
 ## Install it
-Just install it from the [Google Workspace Marketplace]()
+Just install it from the [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/chords_grid_crafter/288629459826)
 
 ## Run it
 The add-on can be used from any opened Google document in the menu `Addons -> Chords Grid Crafter -> Show panel`. This will open a sidebar with all the functionality provided.
 
 ## Use it
+Each input field represents 1 bar of your music.  
 Enter your chords into the text field and separate them with a space.  
 <img src="images/basic_usage.png" width="200px"/><br/>
-You can enter up to 3 chords per field which will be automatically arranged into the grid as follows:
+You can enter up to 4 chords per bar which will be automatically arranged into the grid as follows:
 | Chords count  | Preview                                            | Details                                                                                                                                               |
 | ------------- | -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1             | <img src="images/1_chord.png" width="100px"/>      |                                                                                                                                                       |
