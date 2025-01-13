@@ -5,16 +5,16 @@ Cette extension Google Docs va vous aider à écrire votre musique sous forme de
 
 <img src="locale/fr-FR/images/overview.png" width="800px"/> 
 
-## Comment l'installer
+## Installation
 L'extension peut être installée depuis le [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/chords_grid_crafter/288629459826)
 
-## Comment l'exécuter
+## Comment l'exécuter ?
 Une fois installée vous pouvez utiliser l'extension depuis tout document Google docs. Lorsqu'un document est ouvert cliquez dans le menu sur The add-on can be used from any opened Google document in the menu `Extensions -> Chords Grid Crafter -> Afficher le panneau`. Cela ouvrira le panneau latéral de l'extension dans lequel vous pouvez créer vos grilles d'accords.
 
-## Comment cela fonctionne
+## Comment cela fonctionne ?
 L'extension vous permet de décrire votre grille d'accords qui sera ensuite insérée sous forme d'image à l'endroit sélectionné dans le document courant. L'image de grille contient tous les détails nécessaires pour que vous puissiez par la suite continuer à l'éditer.
 
-## Comment l'utiliser
+## Utilisation
 Chaque champ de texte représente une mesure de votre musique.  
 Saisissez dans le champ texte vos accords séparés par des espaces.  
 <img src="locale/fr-FR/images/basic_usage.png" width="200px"/>  
@@ -64,5 +64,5 @@ Choisissez dans quel ordre vous désirez lire les accords pour chaque mesure:
 ### Echelle de sortie
 Choisissez comment la grille sera dimensionnée au moment de l'insertion dans le document.
 
-## Issues or ideas for improvement
-The plugin is just a hobby project of mine and is non-profitable. The code is open source and can be found [here](https://github.com/the8tre/gdocs-chords-grid-crafter) on GitHub. It does not collect any data of yours or read documents outside the document being edited. If you have any idea for improvement or encounter any issue, please let me know, and I’d be happy to resolve it if my time schedule allows me to.
+## Un problème, une idée ?
+Cette extension est un hobby et n'a aucun but lucratif. Le code est Open Source et peut être trouvé [ici](https://github.com/the8tre/gdocs-chords-grid-crafter) sur GitHub. L'extension ne collecte aucune de vos données et ne peut rien lire d'autre en dehors du document en cours d'édition. Si vous rencontrez un problème ou avez des idées d'amélioration n'hésitez pas à m'en faire part, je les traiterai avec plaisir.
